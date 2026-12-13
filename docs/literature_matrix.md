@@ -1,0 +1,12 @@
+# Literature Matrix
+
+| # | Source | URL | Accessed | What it covers | Strengths | Weaknesses | Relevance to my project |
+|---|---|---|---|---|---|---|---|
+| 1 | P. Cichonski, T. Millar, T. Grance, K. Scarfone, "Computer Security Incident Handling Guide", NIST SP 800-61 Rev. 2, 2012 | https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final | 2026-12-14 | Incident response lifecycle, including detection and analysis of security events | Authoritative, widely used framework | Written for organisations, not for small tools; published in 2012 | Shows why log review and alerting belong in the detection and analysis phase |
+| 2 | MITRE, "MITRE ATT&CK" knowledge base | https://attack.mitre.org/ | 2026-12-14 | Catalogue of attacker tactics and techniques, including brute-force credential attacks | Standard vocabulary for describing attacks; regularly updated | Describes techniques but does not supply detection code | Used to justify and name my rules, for example repeated failed logins as brute force |
+| 3 | Python Software Foundation, "logging: Logging facility for Python" | https://docs.python.org/3/library/logging.html | 2026-12-14 | How Python programs produce log records with levels, timestamps and messages | Official documentation, clear examples | Explains logging, not security analysis | Helps me understand log record structure and design my own alert logging |
+| 4 | SQLite, "SQLite Documentation" | https://www.sqlite.org/docs.html | 2026-12-14 | SQLite database engine, SQL syntax and the Python-compatible file format | Lightweight, no server needed, official reference | Not designed for very large concurrent workloads | Justifies storing events and alerts in SQLite for a small prototype |
+| 5 | Microsoft Learn, "Windows security auditing" documentation (for example events 4624 successful logon and 4625 failed logon) | https://learn.microsoft.com/windows/security/threat-protection/auditing/security-auditing-overview | 2026-12-14 | How Windows records security events, including successful and failed logons | Shows real-world log fields and event types | Vendor-specific, Windows only | Shows what real authentication logs contain, so my synthetic fields are realistic |
+
+## Note
+Academic papers on rule-based detection and log analysis will be added after searching Google Scholar and IEEE Xplore.
