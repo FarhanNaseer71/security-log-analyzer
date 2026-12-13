@@ -7,3 +7,11 @@
 - Proposal written
 - Tasks: Farhan - all tasks (individual project)
 - Blockers: none
+
+## Week 2
+- Read the 5 sources in the literature matrix and built the matrix
+- Chose log format: CSV
+- Wrote the data dictionary, dataset note and detection rules
+- Drafted report Chapters 1 and 2
+- Tasks: Farhan - all tasks (individual project)
+- Blockers: none
